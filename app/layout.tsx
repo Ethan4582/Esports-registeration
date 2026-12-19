@@ -4,7 +4,7 @@ import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/next"
 
 export const metadata: Metadata = {
-  title: "Glitch Esports 2026",
+  title: "Glitch Esports 2025",
   description: "The ultimate national esports tournament experience",
     generator: 'v0.dev'
 }
